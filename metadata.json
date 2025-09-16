@@ -1,0 +1,6 @@
+{
+  "name": "StormFins3",
+  "description": "A communication and management app for swim teams, connecting captains and swimmers. It handles training schedules, points, rankings, and alerts.",
+  "manifest": "manifest.json",
+  "requestFramePermissions": []
+}
